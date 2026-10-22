@@ -1,20 +1,22 @@
 ---
 ---
 layout: post
-title: "2026-09-30 Modified Salting Out Protocol"
-date: 2026-09-30
+title: "2026-10-01 Modified Salting Out Protocol"
+date: 2026-10-01
 categories: [genomics, stylaster]
 ---
 
 ## OBJECTIVE
 Salting out protocol for extraction of HMW, high quality, *Stylaster californicus* gDNA. Salting out extraction *should* remove protein and polysaccharide contamination more effectively, which has historically been an issue with this sample. Sample modified from https://www.authorea.com/doi/full/10.22541/au.170669467.78626984/v1 after personal communication with authors that have experience extracting from species from this family. 
 
+Salting Out Theory: High salt content dehydrates proteins through osmosis, which forces them to clump together
+
 ## SAMPLES
 
-| Sample               |Tube Mass (mg)| Tube + Fragment mass (mg)|
-|    :----:            |    :----:    |    :----:                |  
-| 9/11/2026  SC2_1        |   1008.8     |          1048.8       |
-| 9/11/2026  SC2_2        |   1012.8     |          1161         |
+| Sample               |Tube Mass (mg)    | Tube + Fragment mass (mg)|
+|    :----:            |    :----:        |    :----:                |  
+| 10/01/2026  SC2_1        |   1006.2     |          1166.2       |
+| 10/01/2026  SC2_2        |   1014.5     |          1092         |
 
 # REAGENTS
 
@@ -38,8 +40,12 @@ b.	42 µl 0.5 M EDTA
 c.	20 µl proteinase K
 
 3. Mix carefully and incubate at 65˚C overnight.
+NOTE
+- Orange supernatant
 
-4. Add 2 uL RNase A (100 mg/mL) and incubate on thermomixer at 37˚C for 30 minutes in the ThermoMixer 300 RPM
+4. Add 10 uL RNase A (20 mg/mL) and incubate on thermomixer at 37˚C for 30 minutes in the ThermoMixer 300 RPM
+NOTE
+- forgot which tube I added 10 uL RNase A to, so just added 5 more uL to both just in case
 
 Protein/Cellular Debris Removal
 
@@ -50,10 +56,13 @@ Protein/Cellular Debris Removal
 7. Transfer supernatant to a new 1.5 ml microcentrifuge. Discard the previous tube.
 
 8. Repeat steps 5-7.
+NOTE
+- After second ammonium acetate spin down, small pellet on bottom of tube.
+- SC2_A still slightly orange in hue, SC2_B completely clear
 
 Precipitation 
 
-9. Add 700 µl cold isopropanol (volume ratio 1:1). Mix by inverting gently 50 times. Centrifuge at 8000 x g for 5 minutes.
+9. Add equal volume cold isopropanol (volume ratio 1:1). Mix by inverting gently 50 times. Centrifuge at 8000 x g for 5 minutes.
 
 10.	Carefully discard the supernatant, avoiding contact with the pellet. Drain the tube by placing on sterile blue roll, taking care that the pellet remains in the tube. 
 
@@ -67,7 +76,7 @@ Washing
 
 Rehydration
 
-16.	Re-suspend dried pellets with 50 AE Buffer (Qiagen).  Invert tube to mix and spin down using centrifuge.
+16.	Re-suspend dried pellets with 50 AE Buffer (Qiagen). Invert tube to mix and spin down using centrifuge.
 
 17.	Incubate at room temperature for 30 minutes or in the fridge overnight. 
 
