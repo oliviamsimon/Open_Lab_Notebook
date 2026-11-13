@@ -4,12 +4,11 @@ title: "2026-11-13 NEB gDNA Spin Cleanup"
 date: 2026-11-13 
 categories: [genomics, stylaster, leptogorgia]
 ---
+gDNA Sample Cleanup w/ Monarch Spin gDNA Extraction Kit
 
 ## SAMPLES
 
-7/15/2026 SC3 gDNA extracts
-- Nanodrop: 248.7 ng/µl4.975; 260/280: 1.80; 260/230: 1.65
-- ~50 uL sample
+
 
 ## OBJECTIVE
 
@@ -42,3 +41,6 @@ Clean contaminants from sample following DNA extraction.
 10. Place the Monarch Spin Column S2C in a DNase-free 1.5 ml microfuge tube (not included). Add 100 μl preheated (60°C) gDNA Elution Buffer, close the cap and incubate at 60˚C for 5 minutes.
 
 11. Centrifuge for 1 minute at maximum speed (> 12,000 x g) to elute the gDNA. 
+
+## NOTES
+- all steps spun down at 17,000 x g @ ~4-12˚C
