@@ -24,8 +24,9 @@ PROTOCOL
 5. Spin at 17,000 x g for 30 mins @ 4˚C or until pellet is visible.
 6. Decant supernatant.
 7. Add 500 uL ice cold 70% ethanol. Flick to mix sample then centrifuge at 17,000 x g for 5 minutes @ 4˚C.
-8. Carefully remove ethanol
-9. Air dry sample for 10 minutes, then resuspend in RNase free water.
+8. Carefully remove ethanol.
+9. Air dry sample for 10 minutes, then resuspend in 60 uL RNase free water overnight at 4˚C
 10. Flick to mix.
+
 
 
