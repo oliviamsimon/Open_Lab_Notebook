@@ -27,6 +27,7 @@ PROTOCOL
 8. Carefully remove ethanol.
 9. Air dry sample for 10 minutes, then resuspend in 60 uL RNase free water overnight at 4˚C
 10. Flick to mix.
+11. Aliquot 10 uL of each sample into PCR tube for QC.is 
 
 
 
