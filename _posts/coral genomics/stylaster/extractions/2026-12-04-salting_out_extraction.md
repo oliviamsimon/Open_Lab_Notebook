@@ -1,8 +1,8 @@
 ---
 ---
 layout: post
-title: "2026-12-04 Modified Salting Out Protocol"
-date: 2026-12-04
+title: "2026-12-09 Modified Salting Out Protocol"
+date: 2026-12-09
 categories: [genomics, stylaster]
 ---
 
@@ -13,13 +13,16 @@ Salting Out Theory: High salt content dehydrates proteins through osmosis, which
 
 ## SAMPLES
 
-| Sample               |Tube Mass (mg)    | Tube + Fragment mass (mg)|
-|    :----:            |    :----:        |    :----:                |  
-| 12/04/2026  SC1_A        |   1006.2     |          1166.2       |
-| 12/04/2026  SC1_B        |   1006.2     |          1166.2       |
-| 12/04/2026  SC3_A        |   1014.5     |          1092         |
-| 12/04/2026  SC3_B        |   1014.5     |          1092         |
-# REAGENTS
+| Sample               |Tube Mass (mg)    | Tube + Fragment mass (mg)| Fragment mass (mg)|
+|    :----:            |    :----:        |    :----:                |  :----:           |
+| 12/04/2026  SC1_A        |   1012.5     |          1192.3          | 179.8            |
+| 12/04/2026  SC1_B        |   1012.3     |          1170.3          | 158            |
+| 12/04/2026  SC3_A        |   1005.4     |          1117.4            | :----:            |
+| 12/04/2026  SC3_B        |   1008.1     |          1184.3            | :----:            |
+| 12/04/2026  SC3_C        |               |                            | ~200            |
+* SC3_C is overflow material, didn't really weigh it 
+
+## REAGENTS
 
 1. 1% Cell Lysis Buffer (350 uL x sample)
     a. 100mM Tris-Cl
@@ -58,9 +61,7 @@ Protein/Cellular Debris Removal
 7. Transfer supernatant to a new 1.5 ml microcentrifuge. Discard the previous tube.
 
 8. Repeat steps 5-7.
-NOTE
-- After second ammonium acetate spin down, small pellet on bottom of tube.
-- SC2_A still slightly orange in hue, SC2_B completely clear
+
 
 Precipitation 
 
@@ -74,7 +75,7 @@ Washing
 
 12.	Carefully discard the supernatant, avoiding contact with the pellet. If a lot of supernatant remains, pulse centrifuge the tubes and discard the supernatant using a smaller pipette, again avoiding contact with the pellet.
 
-13.	Allow to air dry to 10-20 minutes. Non-contaminated pellets will turn more transparent as they dry.  Avoid over-drying the DNA pellet, as the DNA will be difficult to dissolve.
+13.	Air dry in speedvac on low mode for 5 minutes. Non-contaminated pellets will turn more transparent as they dry.  Avoid over-drying the DNA pellet, as the DNA will be difficult to dissolve.
 
 Rehydration
 
